@@ -214,21 +214,14 @@ Unit-тесты покрывают основные сценарии работ�
 
 ## Screenshots
 
-### Auth
-![Auth](Screenshots/signIn.jpg)
-![Auth](Screenshots/signUp.jpg)
-
-### Camera
-![Camera](Screenshots/camera.jpg)
-
-### Friends
-![Friends](Screenshots/friends.jpg)
-
-### Preview
-![Preview](Screenshots/preview.jpg)
-
-### Profile
-![Profile](Screenshots/profile.jpg)
+<div align="center">
+  <img src="Screenshots/signIn.jpg" width="180">
+  <img src="Screenshots/signUp.jpg" width="180">
+  <img src="Screenshots/camera.jpg" width="180">
+  <img src="Screenshots/friends.jpg" width="180">
+  <img src="Screenshots/preview.jpg" width="180">
+  <img src="Screenshots/profile.jpg" width="180">
+</div>
 
 ---
 
